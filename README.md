@@ -126,17 +126,13 @@ The current Architecture Committee members are:
 - Steve Horsman ([@stevenhorsman](https://github.com/stevenhorsman)), [IBM](https://www.ibm.com).
 - Zvonko Kaiser ([@zvonkok](https://github.com/zvonkok)), [NVIDIA](https://www.nvidia.com).
 
-Architecture Committee elections take place in the Autumn (3 seats available) and in the Spring (4 seats available). Anyone who has made contributions to the project will be eligible to run, and anyone who has had code merged into the Kata Containers project in the 12 months (a Contributor) before the election will be eligible to vote. There are no term limits, but in order to encourage diversity, no more than 2 of the 7 seats can be filled by any one organization.
+Architecture Committee elections are run on a staggered six month cycle (3 seats and 4 seats) in order to ensure consistency across terms while allowing new leaders to begin to serve. Anyone who has made contributions to the project will be eligible to run, and anyone who has had code merged into the Kata Containers project in the 12 months (a Contributor) before the election will be eligible to vote. There are no term limits, but in order to encourage diversity, no more than 2 of the 7 seats can be filled by any one organization.
 
 The exact size and model for the Architecture Committee may evolve over time based on the needs and growth of the project, but the governing body will always be committed to openness, diversity and the principle that technical decisions are made by technical Contributors.
 
 See [the elections documentation](elections) for further details.
 
-### Architecture Committee Meetings
-
-The Architecture Committee meets every Thursday at 1300 UTC. Agenda & call info can be found [here](https://etherpad.opendev.org/p/Kata_Containers_Architecture_Committee_Mtgs).
-
-In order to efficiently organize the Architecture Committee (AC) meetings, maximize the benefits for the community, and be as inclusive as possible, the AC recommends following a set of [guidelines](AC-Meeting-Guidelines.md) for raising topics during the weekly meetings.
+See the [duties and responsibilities document](AC_Duties_and_Responsibilities.md) to learn more about serving on the AC.
 
 # Vendoring code
 
