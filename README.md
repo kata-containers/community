@@ -5,7 +5,6 @@
     * [Join Us](#join-us)
     * [Users](#users)
     * [Contributors](#contributors)
-    * [Review Team](#review-team)
     * [Resource Owners](#resource-owners)
 * [Governance](#governance)
     * [Developers](#developers)
@@ -15,11 +14,7 @@
         * [Owner](#owner)
     * [Architecture Committee](#architecture-committee)
         * [Architecture Committee Meetings](#architecture-committee-meetings)
-* [Vendoring code](#vendoring-code)
 * [Vulnerability Handling](#vulnerability-handling)
-    * [Vulnerability Management Team](#vulnerability-management-team)
-    * [Reporting Vulnerabilities](#reporting-vulnerabilities)
-    * [Vulnerability Disclosure Process](#vulnerability-disclosure-process)
 * [Week in Review template](#week-in-review-template)
 
 # About Kata Containers
@@ -32,7 +27,7 @@ Kata Containers combines technology from [Intel® Clear Containers](https://gith
 
 # Community
 
-Kata Containers is working to build a global, diverse and collaborative community. Anyone who is interested in supporting the technology is welcome to participate. Learn how to contribute on the [Community pages](https://katacontainers.io/community/). We are seeking different expertise and skills, ranging from development, operations, documentation, marketing, community organization and product management.
+Kata Containers is working to build a global, diverse and collaborative community. Anyone who is interested in supporting the technology is welcome to participate. Any form of contribution is welcome, we are always seeking different expertise and skills, ranging from development, operations, documentation, marketing, community organization and product management.
 
 ## Join Us
 
@@ -40,27 +35,16 @@ You can join our community on any of the following places:
 
 * Join our [mailing list](http://lists.katacontainers.io/).
 
-* Use the `irc.oftc.net` IRC server to join the discussions:
-  * General discussions channel: [`#kata-general`](http://webchat.oftc.net/?channels=kata-general).
-  * Development discussions channel: [`#kata-dev`](http://webchat.oftc.net/?channels=kata-dev).
-
 * Get an [invite to our Slack channel](https://bit.ly/3bbRXOV).
   and then [join us on Slack](https://katacontainers.slack.com/).
 
-* Follow us on [Twitter](https://twitter.com/KataContainers) or
-  [Facebook](https://www.facebook.com/KataContainers).
-
 ## Users
 
-See [Kata Containers installation user guides](https://github.com/kata-containers/kata-containers/blob/main/docs/install/README.md) for details on how to install Kata Containers for your preferred distribution.
+See [Kata Containers quick-start and installation guides](https://kata-containers.github.io/kata-containers/) for details on how to install Kata Containers in your environment.
 
 ## Contributors
 
-See the [contributing guide](CONTRIBUTING.md) for details on how to contribute to the project.
-
-## Review Team
-
-See the [rota documentation](Rota-Process.md).
+See the [contributing guide](https://github.com/kata-containers/kata-containers/blob/main/CONTRIBUTING.md) in the kata-containers repo for details on how to get involved in the project.
 
 ## Resource Owners
 
@@ -138,52 +122,14 @@ The Architecture Committee meets every Thursday at 1300 UTC. Agenda & call info 
 
 In order to efficiently organize the Architecture Committee (AC) meetings, maximize the benefits for the community, and be as inclusive as possible, the AC recommends following a set of [guidelines](AC-Meeting-Guidelines.md) for raising topics during the weekly meetings.
 
-# Vendoring code
-
-See the [vendoring documentation](VENDORING.md).
-
 # Vulnerability Handling
 
-Vulnerabilities in Kata are handled by the
+Anyone who finds a security vulnerability in the Kata Containers runtime can and
+should report that to the community by following the
+[vulnerability reporting process](https://github.com/kata-containers/kata-containers/blob/main/SECURITY.md#reporting-a-vulnerability).
+
+Vulnerabilities are handled by the
 [Vulnerability Management Team (VMT)](VMT/VMT.md).
-There are generally two phases:
-- The reporting of a vulnerability to the VMT
-- Handling and disclosure of the vulnerability by the VMT
-
-## Vulnerability Management Team
-
-The responsibilities of the VMT, the criteria for joining it, and the criteria
-for being removed from it are described in the
-[VMT charter](VMT/VMT-charter.md).
-
-## Reporting Vulnerabilities
-
-Vulnerabilities in Kata should be reported using the
-[responsible disclosure](https://en.wikipedia.org/wiki/Responsible_disclosure) model.
-
-There are two methods available to report vulnerabilities to the Kata community:
-
-1) Report via a private issue on the [Kata Containers launchpad](https://launchpad.net/katacontainers.io)
-1) Email any member of the [Kata Containers architecture committee](#architecture-committee) directly
-
-When reporting a vulnerability via the launchpad:
-
-- You will need to create a launchpad login account.
-- Preferably, but at your discretion, create the report as "Private Security", so the VMT can assess and
-  respond in a responsible manner. Only the VMT members will be able to view a "Private Security" tagged
-  issue initially, until it is deemed OK to make it publicly visible.
-
-## Vulnerability Disclosure Process
-
-Vulnerabilities in the Kata Container project are managed by the Kata Containers
-Vulnerability Management Team (VMT). Vulnerabilities are managed using a
-[responsible disclosure](https://en.wikipedia.org/wiki/Responsible_disclosure) model.
-
-Details of how to report a vulnerability, the process and procedures
-used for vulnerability management, and responsibilities of the VMT members
-can be found in the [VMT documentation](VMT/VMT.md).
-
-Previous Kata Containers Security Advisories are [listed on their own page](VMT/KCSA.md).
 
 # Week in Review template
 
