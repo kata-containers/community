@@ -5,3 +5,4 @@ described in the [VMT charter](VMT-charter.md):
 
  * `Markus Rudy` (@burgerdev)
  * `Sumedh Alok Sharma` (@Sumynwa)
+ * `Ya'nan Li` (@Apokleos)
